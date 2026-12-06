@@ -1,1 +1,1 @@
--
+- 03/12/2026 Queda do bitcoin por medo do mercado em relação a IA + comp quantica conseguirem quebrar a criptografia 
